@@ -502,13 +502,13 @@ class GetCapabilitiesStratum extends LoadableStratum(
         );
       }
 
-      result.push(
+/*       result.push(
         createStratumInstance(InfoSectionTraits, {
           name: i18next.t("models.webMapServiceCatalogItem.getCapabilitiesUrl"),
           content: this.catalogItem.getCapabilitiesUrl
         })
       );
-
+ */
       if (
         service &&
         service.Abstract &&
@@ -586,8 +586,8 @@ class GetCapabilitiesStratum extends LoadableStratum(
       i18next.t("models.webMapServiceCatalogItem.serviceContact"),
       i18next.t("preview.created"),
       i18next.t("preview.modified"),
-      i18next.t("preview.updateFrequency"),
-      i18next.t("models.webMapServiceCatalogItem.getCapabilitiesUrl")
+      i18next.t("preview.updateFrequency")
+      //i18next.t("models.webMapServiceCatalogItem.getCapabilitiesUrl")
     ];
   }
 
@@ -825,9 +825,9 @@ class WebMapServiceCatalogItem
   static abstractsToIgnore = ["A compliant implementation of WMS"];
 
   // hide elements in the info section which might show information about the datasource
-  _sourceInfoItemNames = [
+/*   _sourceInfoItemNames = [
     i18next.t("models.webMapServiceCatalogItem.getCapabilitiesUrl")
-  ];
+  ]; */
 
   _webMapServiceCatalogGroup: undefined | WebMapServiceCatalogGroup = undefined;
 

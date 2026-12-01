@@ -9,7 +9,9 @@
           "type": "wms",
           "name": "modulo calcolo",
           "url": "https://gis3.rse-web.it/geoserver/wms",
-          "layers": "aeolian:Grid_nazionale_07112022_limiti_amministrativi", 
+          //"layers": "aeolian:Grid_nazionale_07112022_limiti_amministrativi",
+          //"layers": "aeolian:Grid_nazionale_07112022_limiti_amministrativi", 
+          "layers": "aeolian:new_atlante_integrato:grid_nazionale_2026_media2015_2024_limiti_amministrativi",
           "styles": "polygon",
           "opacity": 0.5,
           "featureInfoTemplate": {

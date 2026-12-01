@@ -29,7 +29,8 @@
                 "url":"http://dbeta.rse-web.it/aeolian/aeolian_metadati.php?var_id=230"
               }],
               
-              "layers":"aeolian:griglia_dati_2026_febbr",
+              //"layers":"aeolian:griglia_dati_2026_febbr",
+              "layers":"aeolian:griglia_dati_aeolian_2015_2024",
               "id": "en_eo_temperatura_onshore",
               "styles":"aeolian:temperatura_griglia20240221"
                           

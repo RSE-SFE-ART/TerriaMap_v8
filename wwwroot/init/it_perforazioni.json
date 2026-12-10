@@ -10,7 +10,7 @@
       "id": "Perforazioni",
       "type": "group",
       "name": "Perforazioni",
-      "description": "Questa raccolta comprende informazioni su perforazioni.",
+      "description": "Questa raccolta comprende un insieme di layer informativi relativi alle attività di esplorazione, produzione e stoccaggio di risorse del sottosuolo.",
       "isOpen": false,
       "members": [
         {

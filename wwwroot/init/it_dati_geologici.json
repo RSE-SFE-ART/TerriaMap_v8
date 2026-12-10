@@ -1,3 +1,5 @@
+
+
 {
   "homeCamera": {
     "north": 48,
@@ -90,7 +92,7 @@
               "type": "wms",
               "name": "Quadro unione",
               "description": "Quadro unione Fogli",
-              "url": "https://sinacloud.isprambiente.it/arcgisgeo/services/geo/SGI_ISPRA_Geologia25k/MapServer/WMSServer?request=GetCapabilities",
+              "url": "https://sinacloud.isprambiente.it/arcgisgeo/services/geo/SGI_ISPRA_Geologia25k/MapServer/WMSServer",
               "layers": "8",
               "id": "geo_unione_8"
             },
@@ -203,6 +205,9 @@
               },
               "id": "geo_100k_giaciture"
             },
+   
+
+
             {
               "type": "wms",
               "name": "Quadro Unione",
@@ -245,9 +250,12 @@
           "members": [  
             {
               "type": "wms",
-              "name": "Unità Tettoniche",
+              "name": "Unità Tettonicheee",
               "description": "Unità Tettoniche - servito non in EPSG:3857 quindi non si vede in Terria",
-              "url": "https://sgi2.isprambiente.it/geoserver/ge-core7/wms?version=1.3.0",
+              //"url": "https://sgi2.isprambiente.it/geoserver/ge-core7/wms?version=1.3.0",
+              "url": "https://sgi2.isprambiente.it/geoserver/ge-core7/wms",
+
+
               //"crs":"EPSG:4326",
               //https://sinacloud.isprambiente.it/arcgisgeo/services/geo/SGI_ISPRA_geologia100K/MapServer/WMSServer
               "layers": "unita_tettoniche_1M",

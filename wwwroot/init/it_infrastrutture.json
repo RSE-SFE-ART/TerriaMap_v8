@@ -37,7 +37,8 @@
           "type": "wms",
           "name": "Rete AT - OSM",
           "description": "Tracciati degli elettrodotti ad alta tensione per il territorio nazionale forniti da <a href=\"https://www.openstreetmap.org/\">OpenStreetMap</a>.",
-          "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3OSM_power_line",
+          //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3OSM_power_line",
+          "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/OSM_power_line/wms",
           "metadataUrls":[{
             "title":"link metadato",
             "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=216"
@@ -49,12 +50,14 @@
           "type": "wms",
           "name": "Aree sottese alle cabine primarie",
           "description": "Mappa delle aree convenzionali sottese alle cabine primarie sul territorio nazionale.</br> Ogni area convenzionale è caratterizzata da un codice di riferimento composto da 11 caratteri alfanumerici. </br> La mappa è gestita da GSE. </br> Per ulteriori informazioni consultare la pagina <a href=\"https://www.gse.it/servizi-per-te/autoconsumo/mappa-interattiva-delle-cabine-primarie/\">Mappa interattiva delle cabine primarie</a>.",
-          "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3aree_sottese_cabine_primarie",
+          //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3aree_sottese_cabine_primarie",
+          "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/aree_sottese_cabine_primarie/wms",
+          "layers": "new_atlante_integrato:aree_sottese_cabine_primarie",
           "metadataUrls":[{
             "title":"link metadato",
             "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=293"
           }],
-          "layers": "new_atlante_integrato:aree_sottese_cabine_primarie",
+          
           "id": "aree_ac"
         },
         {
@@ -75,7 +78,8 @@
                   "type": "wms",
                   "name": "Numero di utenti in bassa tensione a livello regionale",
                   "description": "Numero di utenti in bassa tensione, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_regioni/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Nel <b>{{anno}}</b> in <b>{{Regione}}</b> erano presenti <b>{{num_utenti}}</b> utenti in bassa tensione</p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=325&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -91,7 +95,8 @@
                   "type": "wms",
                   "name": "Numero di utenti in bassa tensione a livello provinciale",
                   "description": "Numero di utenti in bassa tensione, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_province/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Nel <b>{{anno}}</b> nella provincia di <b>{{Provincia}}</b> erano presenti <b>{{num_utenti}}</b> utenti in bassa tensione</p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -116,7 +121,8 @@
                   "type": "wms",
                   "name": "Durata interruzioni lunghe senza preavviso a livello regionale",
                   "description": "Durata totale media annua delle interruzioni senza preavviso lunghe (cioè con durata superiore a 3 minuti) per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala regionale, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_regioni/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Durata interruzioni lunghe senza preavviso nel <b>{{anno}}</b> in <b>{{Regione}}</b>: <b>{{durtot_spl}}</b> minuti per utente BT</p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=325&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -132,7 +138,8 @@
                   "type": "wms",
                   "name": "Durata interruzioni lunghe senza preavviso a livello provinciale",
                   "description": "Durata totale media annua delle interruzioni senza preavviso lunghe (cioè con durata superiore a 3 minuti) per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala provinciale, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_province/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
                   "featureInfoTemplate": {
                    "template": "<p>Durata interruzioni lunghe senza preavviso nel <b>{{anno}}</b> nella provincia di <b>{{Provincia}}</b>: <b>{{durtot_spl}}</b> minuti per utente BT</p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -148,7 +155,8 @@
                   "type": "wms",
                   "name": "Durata interruzioni lunghe senza preavviso a livello comunale",
                   "description": "Durata totale media annua delle interruzioni senza preavviso lunghe (cioè con durata superiore a 3 minuti) per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala comunale, per il periodo 2020-2024.</br>Il dato comunale è ricavato a partire dal dato provinciale pubblicato da ARERA e viene assegnato a ciascun comune sulla base del numero di abitanti del comune stesso e al relativo grado di concentrazione:</br><ul><li>alta concentrazione (1_AC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione superiore a 50.000 abitanti;</li><li>media concentrazione (2_MC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione superiore a 5.000 abitanti e non superiore a 50.000 abitanti;</li><li>bassa concentrazione (3_BC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione non superiore a 5.000 abitanti.</li></ul>Per alcuni casi particolari, il grado di concentrazione del singolo comune potrebbe non corrispondere alla classificazione di cui sopra, a seguito di istanze presentate dal distributore di competenza ai sensi dell’articolo 4, comma 4.2, della deliberazione 1 settembre 1999, n. 128/99 e approvate dall’Autorità.</br>Il valore comunale non è da intendersi specifico per ciascun comune, ma va inteso come valore medio per tutti i comuni di una stessa provincia caratterizzati dallo stesso grado di concentrazione.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_comuni/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Durata interruzioni lunghe senza preavviso nel <b>{{anno}}</b> nel comune di <b>{{Comune}}</b>: <b>{{durtot_spl}}</b> minuti per utente BT.</br><i>Il valore è stimato a partire dal dato della provincia di {{Provincia}} per il grado di concentrazione {{Grado di concentrazione}}.</i></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -173,7 +181,8 @@
                   "type": "wms",
                   "name": "Numero interruzioni lunghe senza preavviso a livello regionale",
                   "description": "Numero totale annuo delle interruzioni senza preavviso lunghe (cioè con durata superiore a 3 minuti) per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala regionale, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                 // "url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_regioni/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Numero interruzioni lunghe senza preavviso nel <b>{{anno}}</b> in <b>{{Regione}}</b>: <b>{{numtot_spl}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=325&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -189,7 +198,8 @@
                   "type": "wms",
                   "name": "Numero interruzioni lunghe senza preavviso a livello a livello provinciale",
                   "description": "Numero totale annuo delle interruzioni senza preavviso lunghe (cioè con durata superiore a 3 minuti) per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala provinciale, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_province/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Numero interruzioni lunghe senza preavviso nel <b>{{anno}}</b> nella provincia di <b>{{Provincia}}</b>: <b>{{numtot_spl}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -205,7 +215,8 @@
                   "type": "wms",
                   "name": "Numero interruzioni lunghe senza preavviso a livello comunale",
                   "description": "Numero totale annuo delle interruzioni senza preavviso lunghe (cioè con durata superiore a 3 minuti) per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala comunale, per il periodo 2020-2024.</br>Il dato comunale è ricavato a partire dal dato provinciale pubblicato da ARERA e viene assegnato a ciascun comune sulla base del numero di abitanti del comune stesso e al relativo grado di concentrazione:</br><ul><li>alta concentrazione (1_AC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione superiore a 50.000 abitanti;</li><li>media concentrazione (2_MC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione superiore a 5.000 abitanti e non superiore a 50.000 abitanti;</li><li>bassa concentrazione (3_BC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione non superiore a 5.000 abitanti.</li></ul>Per alcuni casi particolari, il grado di concentrazione del singolo comune potrebbe non corrispondere alla classificazione di cui sopra, a seguito di istanze presentate dal distributore di competenza ai sensi dell’articolo 4, comma 4.2, della deliberazione 1 settembre 1999, n. 128/99 e approvate dall’Autorità.</br>Il valore comunale non è da intendersi specifico per ciascun comune, ma va inteso come valore medio per tutti i comuni di una stessa provincia caratterizzati dallo stesso grado di concentrazione.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_comuni/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Numero interruzioni lunghe senza preavviso nel <b>{{anno}}</b> nel comune di <b>{{Comune}}</b>: <b>{{numtot_spl}}</b>.</br><i>Il valore è stimato a partire dal dato della provincia di {{Provincia}} per il grado di concentrazione {{Grado di concentrazione}}.</i></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -230,7 +241,8 @@
                   "type": "wms",
                   "name": "Numero interruzioni brevi senza preavviso a livello regionale",
                   "description": "Numero totale annuo delle interruzioni brevi (cioè con durata superiore a 1 secondo e fino a 3 minuti) senza preavviso per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala regionale, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_regioni/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Numero interruzioni brevi senza preavviso nel <b>{{anno}}</b> in <b>{{Regione}}</b>: <b>{{numtot_spb}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=325&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -246,7 +258,8 @@
                   "type": "wms",
                   "name": "Numero interruzioni brevi senza preavviso a livello provinciale",
                   "description": "Numero totale annuo delle interruzioni brevi (cioè con durata superiore a 1 secondo e fino a 3 minuti) senza preavviso per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala provinciale, per il periodo 2020-2024.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_province/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Numero interruzioni brevi senza preavviso nel <b>{{anno}}</b> nella provincia di <b>{{Provincia}}</b>: <b>{{numtot_spb}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },
@@ -262,7 +275,8 @@
                   "type": "wms",
                   "name": "Numero interruzioni brevi senza preavviso a livello comunale",
                   "description": "Numero totale annuo delle interruzioni brevi (cioè con durata superiore a 1 secondo e fino a 3 minuti) senza preavviso per utente in bassa tensione (BT), al netto delle interruzioni con origine sistema elettrico, espressa in minuti/utente BT, a scala comunale, per il periodo 2020-2024.</br>Il dato comunale è ricavato a partire dal dato provinciale pubblicato da ARERA e viene assegnato a ciascun comune sulla base del numero di abitanti del comune stesso e al relativo grado di concentrazione:</br><ul><li>alta concentrazione (1_AC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione superiore a 50.000 abitanti;</li><li>media concentrazione (2_MC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione superiore a 5.000 abitanti e non superiore a 50.000 abitanti;</li><li>bassa concentrazione (3_BC): insieme dei comuni nei quali è stata rilevata nell’ultimo censimento una popolazione non superiore a 5.000 abitanti.</li></ul>Per alcuni casi particolari, il grado di concentrazione del singolo comune potrebbe non corrispondere alla classificazione di cui sopra, a seguito di istanze presentate dal distributore di competenza ai sensi dell’articolo 4, comma 4.2, della deliberazione 1 settembre 1999, n. 128/99 e approvate dall’Autorità.</br>Il valore comunale non è da intendersi specifico per ciascun comune, ma va inteso come valore medio per tutti i comuni di una stessa provincia caratterizzati dallo stesso grado di concentrazione.</br></br>Elaborazioni di RSE a partire da dati di <a href=\"https://www.arera.it/area-operatori/elequalita/\">ARERA</a>",
-                  "url": "https://gis3.rse-web.it/geoserver/wms",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/interruzioni_comuni/wms",
                   "featureInfoTemplate": {
                   "template": "<p>Numero interruzioni brevi senza preavviso nel <b>{{anno}}</b> nel comune di <b>{{Comune}}</b>: <b>{{numtot_spb}}</b>.</br><i>Il valore è stimato a partire dal dato della provincia di {{Provincia}} per il grado di concentrazione {{Grado di concentrazione}}.</i></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=326&anno={{anno}}\">link al metadato </a> </p>"
                   },

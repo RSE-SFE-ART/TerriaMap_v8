@@ -25,7 +25,8 @@
                   "type": "wms",
                   "name": "Wind - Regional power (MW)",
                   "description": "Map of installed wind power at regional level, expressed in MW, over the years.<br>RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=89&lingua=EN&descrizione=Wind - Regional power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br> ",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "styles":"eo_imp_reg_potenza",
                   "dateFormat":"yyyy",
                   "layers": "new_atlante_integrato:v_regioni_t",
@@ -44,7 +45,8 @@
                   "type": "wms",
                   "name": "Wind - Regional power of mini wind plants (MW)",
                   "description": "Map of wind power relating only to mini wind plants installed at regional level, expressed in MW (reference year, 2015).<br>RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=103&lingua=EN&descrizione=Wind - Regional power of mini wind plants (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "layers": "new_atlante_integrato:v_regioni_t",
                   "styles":"eo_imp_reg_potenza_mini",
                   "initialMessage": {
@@ -70,7 +72,8 @@
                   "type": "wms",
                   "name": "Wind - Regional number of plants",
                   "description": "Map of the number of wind plants installed at regional level over the years. RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=179&lingua=EN&descrizione=Wind - Regional number of plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "layers": "new_atlante_integrato:v_regioni_t",
                   "parameters":{"cql_filter":"var_id=179"},
@@ -88,7 +91,8 @@
                   "type": "wms",
                   "name": "Wind - Regional production (GWh)",
                   "description": "Map of wind production at regional level, expressed in GWh, over the years.<br>RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=90&lingua=EN&descrizione=Wind - Regional production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -109,7 +113,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "layers": "new_atlante_integrato:v_province_t",
                   "parameters": {
@@ -129,7 +134,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "initialMessage": {
                     "title": "Layer view:",
@@ -156,7 +162,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Number of provincial plants<b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "layers": "new_atlante_integrato:v_province_t",
                   "styles":"eo_num_impianti_prov",
@@ -183,7 +190,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "layers": "new_atlante_integrato:v_province_t",
                   "styles":"eo_imp_prov_produzione",
@@ -200,7 +208,8 @@
                   "type": "wms",
                   "name": "Wind - Municipal power (MW)",
                   "description": "Map of wind power at municipal level expressed in MW (reference year 2019).<br> RSE elaborations starting from GSE data, The Wind Power, from Sentinel-2 satellite images and ISTAT (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=218&lingua=EN&descrizione=Wind - Municipal power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Municipal power (MW): <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
@@ -230,7 +239,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Number of municipal plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "metadataUrls":[{
                     "title":"metadata link",
@@ -257,7 +267,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Number of wind turbines generators <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "metadataUrls":[{
                     "title":"metadata link",
@@ -284,7 +295,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Power class <b>{{classe_pot}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=229\">metadata link </a> </p>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3aerogeneratori",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3aerogeneratori",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/aerogeneratori/wms",
                   "metadataUrls":[{
                     "title":"metadata link",
                     "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=229&anno=2019"
@@ -312,7 +324,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional power including pumping (MW)",
                       "description": "Map of hydroelectric power installed at regional level including pumping, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=276&lingua=EN&descrizione=Hydroelectric - Regional power including pumping (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br> ",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -332,7 +345,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional power net of pumping (MW)",
                       "description": "Map of hydroelectric power net of pumping installed at regional level, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=95&lingua=EN&descrizione=Hydroelectric - Regional power net of pumping (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      // "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -359,7 +373,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Provincial power including pumping (MW)",
                       "description": "Map of installed hydroelectric capacity including pumping at provincial level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=277&lingua=EN&descrizione=Hydroelectric - Provincial power including pumping (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -379,7 +394,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Provincial power net of pumping (MW)",
                       "description": "Map of installed hydroelectric capacity net of pumping at provincial level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=76&lingua=EN&descrizione=Hydroelectric - Provincial power net of pumping (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -406,7 +422,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional power of mini hydroelectric plants (MW)",
                       "description": "Map of hydroelectric power, relating only to mini-hydro plants, installed at regional level expressed in MW (reference year, 2015).<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=104&lingua=EN&descrizione=Hydroelectric - Regional power of mini hydroelectric plants (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}\">metadata link </a> </p>"
@@ -433,7 +450,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Provincial power of mini hydroelectric plants (MW)",
                       "description": "Map of hydroelectric power, relating to mini-hydro plants only, installed at provincial level, expressed in MW (reference year, 2015).<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=86&lingua=EN&descrizione=Hydroelectric - Provincial power of mini hydroelectric plants (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}\">metadata link </a> </p>"
@@ -469,7 +487,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional production (GWh)",
                       "description": "Map of hydroelectric production at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=210&lingua=EN&descrizione=Hydroelectric - Regional production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -489,7 +508,8 @@
                       "type": "wms",
                       "name": "Hydro - Regional production net of pumping (GWh)",
                       "description": "Map of hydroelectric production net of pumped storage at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=184&lingua=EN&descrizione=Hydro - Regional production net of pumping (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional production excluding pumping (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -509,7 +529,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional production from pumped storage (GWh)",
                       "description": "Map of pumped hydroelectric production at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=188&lingua=EN&descrizione=Hydroelectric - Regional production from pumped storage (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional production from pumped storage (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=IT&limite=reg\"><font color='#FFFFFF'>Visualizza grafico storico</a></font></td></tr></table>"
@@ -529,7 +550,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional production from reservoir net of pumping (GWh)",
                       "description": "Map of hydroelectric production from reservoir plants (net of pumped storage), expressed in GWh, over the years. <br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=187&lingua=EN&descrizione=Hydroelectric - Regional production from reservoir net of pumping (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional reservoir production excluding pumped storage (GWh)<b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -549,7 +571,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Regional production from basin plants (GWh)",
                       "description": "Map of production from basin plants at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=185&lingua=EN&descrizione=Hydroelectric - Regional production from basin plants (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional production from basin plants (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=IT&limite=reg\"><font color='#FFFFFF'>Visualizza grafico storico</a></font></td></tr></table>"
@@ -569,7 +592,8 @@
                       "type": "wms",
                       "name": "Hydro - Regional production from flowing water plants (GWh)",
                       "description": "Map of production from flowing water plants at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=186&lingua=EN&descrizione=Hydro - Regional production from flowing water plants (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Regional production from flowing water plants (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -589,7 +613,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Provincial production including pumping (GWh)",
                       "description": "Map of hydroelectric production including pumping at provincial level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=278&lingua=EN&descrizione=Hydroelectric - Provincial production including pumping (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -609,7 +634,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Provincial production net of pumping (GWh)",
                       "description": "Map of hydroelectric production net of pumping at provincial level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries). \n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=77&lingua=EN&descrizione=Hydroelectric - Provincial production net of pumping (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -629,7 +655,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Provincial production from pumped storage (GWh)",
                       "description": "Map of hydroelectric production from pumping at provincial level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries). \n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=279&lingua=EN&descrizione=Hydroelectric - Provincial production from pumped storage (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -658,7 +685,8 @@
                       "type": "wms",
                       "name": "Hydroelectric - Number of regional plants",
                       "description": "Map of the number of hydroelectric plants at regional level, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=183&lingua=EN&descrizione=Hydroelectric - Number of regional plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br> ",
-                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                      "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                       "dateFormat":"yyyy",
                       "featureInfoTemplate": {
                         "template": "<p>Number of regional plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -682,7 +710,8 @@
                     "title":"metadata link",
                     "url":"http://dbeta.rse-web.it/ .php?var_id=306&anno=2024"
                   }],
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3impianti_idroelettrici_2024%22",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3impianti_idroelettrici_2024%22",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/impianti_idroelettrici_2024/wms",
                   "featureInfoTemplate": {
                         "template": "<p>Plant <b>{{denom_imp}}</b>, Power (MW) <b>{{pot_eff__1}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=306&anno=2024\">metadata link </a></p>"
                       },
@@ -706,7 +735,9 @@
                     "title":"metadata link",
                     "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=307&anno=2024"
                   }],
-                  "url": "https://gis3.rse-web.it/geoserver/wms?service=WMS&version=1.3.0&request=GetMap&layers=gruppo_idroelettrico_en%22",
+                  //"url": "https://gis3.rse-web.it/geoserver/wms?service=WMS&version=1.3.0&request=GetMap&layers=gruppo_idroelettrico_en%22",
+                  "url": "https://gis3.rse-web.it/geoserver/gruppo_idroelettrico_en/wms",
+                  
                   "layers": "gruppo_idroelettrico_en",
                   //"legendUrl": "http://dbeta.rse-web.it/immagini/baffo.jpg",
                   //"legendUrl": "http://dbeta.rse-web.it/dbeta/immagini/baffo.jpg",
@@ -724,7 +755,8 @@
                   "type": "wms",
                   "name": "Reservoirs",
                   "description": "<p>Map of reservoirs in the country (reference year 2024). A total of 521 reservoirs are located.</p><p>The database was built from information taken primarily from the website of the <a href=\"https://dgdighe.mit.gov.it/categoria/articolo/_cartografie_e_dati/_cartografie/cartografia_dighe\">General Directorate for Dams and Water Infrastructures</a> and from the publication \"Retention Dams of Italian Hydroelectric Plants\" (ANIDEL/Enel), updated and integrated through specific research.</p><p>For hydroelectric reservoirs, it is possible to identify the hydroelectric plant supplied by activating the \"Plants/Plant-Reservoir Relationships\" layer.</p><table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=212&lingua=EN&descrizione=Reservoirs\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3hesci_laghi2020",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3hesci_laghi2020",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/hesci_laghi2020/wms",
                   "metadataUrls":[{
                     "title":"metadata link",
                     "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=212&anno=2020"
@@ -741,7 +773,8 @@
                     "title":"metadata link",
                     "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=211&anno=2020"
                   }],
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3hesci_dighe_2020",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3hesci_dighe_2020",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/hesci_dighe2020/wms",
                   "layers": "new_atlante_integrato:hesci_dighe2020",
                   "id": "H_dam"
                 }
@@ -770,7 +803,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Regional power (MW)",
                   "description": "Map of the photovoltaic power installed at regional level, expressed in MW, over the years.<br>RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=91&lingua=EN&descrizione=Photovoltaics - Regional power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -790,7 +824,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Number of regional plants",
                   "description": "Map of the number of photovoltaic plants at regional level, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=71&lingua=EN&descrizione=Photovoltaics - Number of regional plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional number of plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -810,7 +845,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Regional production (GWh)",
                   "description": "Map of photovoltaic production at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=92&lingua=EN&descrizione=Photovoltaics - Regional production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link</a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -830,7 +866,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Provincial power (MW)",
                   "description": "Photovoltaic power map at provincial level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=72&lingua=EN&descrizione=Photovoltaics - Provincial power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -850,7 +887,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Number of provincial plants",
                   "description": "Map of the number of photovoltaic plants at regional level, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=181&lingua=EN&descrizione=Photovoltaics - Number of provincial plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial number of plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -870,7 +908,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Provincial production (GWh)",
                   "description": "Map of photovoltaic production at provincial level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=73&lingua=EN&descrizione=Photovoltaics - Provincial production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -890,7 +929,8 @@
                   "type": "wms",
                   "name": "Photovoltaics - Municipal power on ground systems (> 100 kW)",
                   "description": "Map of the power of photovoltaic systems installed on the ground at the municipal level relating only to systems with a power greater than 100 kW (reference year, 2021).<br>RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=219&lingua=EN&descrizione=Photovoltaics - Municipal power on ground systems (> 100 kW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Municipal power on land (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
@@ -917,7 +957,8 @@
                   "type": "wms",
                   "name": "Photovoltaic - Number of municipal ground-mounted systems (> 100 kW).",
                   "description": "Map of the number of photovoltaic plants installed on the ground at municipal level relating only to plants with power exceeding 100 kW (reference year, 2021).<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=215&lingua=EN&descrizione=Photovoltaic - Number of municipal ground-mounted systems (> 100 kW).\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Municipal number of plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a> </p>"
@@ -944,7 +985,8 @@
                   "type": "wms",
                   "name": "Photovoltaic – Delineation of Ground-Mounted PV Plants (> 100 kW)",
                   "description": "Map of ground-mounted photovoltaic (PV) plant footprints, including only plants with an installed capacity above 100 kW (reference year: 2021).<br>RSE elaborations starting from GSE and ISTAT data (administrative boundaries).</br></br> <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=328&lingua=EN&descrizione=Map of ground-mounted photovoltaic (PV) plant footprints, including only plants with an installed capacity above 100 kW\"><font color='#FFFFFF' size = 2>Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3impianti_fv_perimetrazione_ai",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3impianti_fv_perimetrazione_ai",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/impianti_fv_perimetrazione_ai/wms",
                   "dateFormat":"dd-mm-yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Delineation of Ground-Mounted PV Plant in the municipality of <b>{{COMUNE}}</b> in the province of <b>{{DEN_UTS}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=328&anno=2021\">metadata link</a> </p>"
@@ -977,7 +1019,8 @@
                   "type": "wms",
                   "name": "Geothermal - Regional power (MW)",
                   "description": "Map of installed geothermal power at regional level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries)\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=93&lingua=EN&descrizione=Geothermal - Regional power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -997,7 +1040,8 @@
                   "type": "wms",
                   "name": "Geothermal - Number of regional plants",
                   "description": "Map of the number of geothermal plants at regional level, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n  <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=177&lingua=EN&descrizione=Geothermal -  Number of regional plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional number of plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1017,7 +1061,8 @@
                   "type": "wms",
                   "name": "Geothermal - Regional production (GWh)",
                   "description": "Map of geothermal production at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n  <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=94&lingua=EN&descrizione=Geothermal - Regional production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link</a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1037,7 +1082,8 @@
                   "type": "wms",
                   "name": "Geothermal - Provincial power (MW)",
                   "description": "Map of geothermal power at provincial level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n  <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=74&lingua=EN&descrizione=Geothermal - Provincial power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1057,7 +1103,8 @@
                   "type": "wms",
                   "name": "Geothermal - Number of provincial plants",
                   "description": "Map of the number of geothermal plants at provincial level, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n  <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=178&lingua=EN&descrizione=Geothermal - Number of provincial plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Number of provincial plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1077,7 +1124,8 @@
                   "type": "wms",
                   "name": "Geothermal - Provincial production (GWh)",
                   "description": "Map of geothermal production at provincial level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries).\n\n  <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=75&lingua=EN&descrizione=Geothermal - Provincial production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1097,7 +1145,8 @@
                   "type": "wms",
                   "name": "Geothermal - Municipal power (MW) ",
                   "description": "Map of geothermal power at the municipal level (reference year 2019).<br> RSE elaborations starting from the Global Power Plant Database and ISTAT (administrative boundaries). \n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=220&lingua=EN&descrizione=Geothermal - Municipal power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Municipal plant power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=220\">metadata link </a> </p>"
@@ -1124,7 +1173,8 @@
                   "type": "wms",
                   "name": "Geothermal - Number of municipal plants",
                   "description": "Map of the number of geothermal plants at municipal level (reference year 2019). <br> RSE elaborations starting from Global Power Plant Database and ISTAT (administrative boundaries). \n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=203&lingua=EN&descrizione=Geothermal - Number of municipal plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_comuni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_comuni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Municipal number of plants: <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=203\">metadata link </a> </p>"
@@ -1154,7 +1204,8 @@
                   "featureInfoTemplate": {
                     "template": "<p>Power (MW)  <b>{{potenza_mw}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=202\">metadata link </a> </p>"
                   },
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_impianti_geot_esist",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_impianti_geot_esist",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_impianti_geot_esist/wms",
                   "metadataUrls":[{
                     "title":"metadata link",
                     "url":"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=202"
@@ -1175,7 +1226,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional power (MW)",
                   "description": "Map of the power of biomass plants (solid, including biodegradable RU, liquid, gaseous) at regional level, expressed in MW, over the years.<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=78&lingua=EN&descrizione=Biomass - Regional power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br> ",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1202,7 +1254,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional number of plants",
                   "description": "Map of the number of biomass plants (solid, including biodegradable RU, liquid, gaseous) at regional level, over the years.<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative bouindaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=201&lingua=EN&descrizione=Biomass - Regional number of plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br> ",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional number of plants <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link</a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1229,7 +1282,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional electricity production (GWh)",
                   "description": "Map of production from biomass plants (solid, including biodegradable RU, liquid, gaseous) at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=97&lingua=EN&descrizione=Biomass - Regional electricity production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1249,7 +1303,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional electricity production from biogas (GWh)",
                   "description": "Map of production from biogas plants at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=195&lingua=EN&descrizione=Biomass - Regional electricity production from biogas (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production from biogas (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1276,7 +1331,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional electricity production from bioliquids (GWh)",
                   "description": "Map of production from bioliquid plants at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries). For further information see metadata.</p>\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=189&lingua=EN&descrizione=Biomass - Regional electricity production from bioliquids (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production from bioliquids (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1303,7 +1359,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional electricity production from solid biomass other than wastee (GWh)",
                   "description": "Map of production from solid biomass plants other than waste, at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=198&lingua=EN&descrizione=Biomass - Regional electricity production from solid biomass other than waste (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production from solid biomass (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1330,7 +1387,8 @@
                   "type": "wms",
                   "name": "Biomass - Regional electricity production from regional biodegradable RU (GWh)",
                   "description": "Map of production from biodegradable municipal waste plants, at regional level, expressed in GWh, over the years.<br> RSE processing elaborations from GSE, TERNA and ISTAT data (administrative boundaries). For further information see metadata.</p> \n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=192&lingua=EN&descrizione=Biomass - Regional electricity production from regional biodegradable RU (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production from biodegradable RU (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1357,7 +1415,8 @@
                   "type": "wms",
                   "name": "Biomass - Provincial electricity production (GWh)",
                   "description": "Map of production from biomass plants (solid, including biodegradable RU, liquid, gaseous) at provincial level, expressed in GWh, over the years.<br>  RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=79&lingua=EN&descrizione=Biomass - Provincial electricity production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1377,7 +1436,8 @@
                   "type": "wms",
                   "name": "Biomass - Provincial electricity production from biogas (GWh)",
                   "description": "Map of production from biogas plants at provincial level, expressed in GWh, over the years.<br>The provincial production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) was calculated starting from the percentage production data on the national total.<br> Due to rounding in the starting data, in some cases, the sum of the production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) of a given province does not coincide with the total biomass production (including all types) of the province itself (statistical data provided by TERNA).<br> RSE processing starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=197&lingua=EN&descrizione=Biomass - Provincial electricity production from biogas (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production from biogas (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1404,7 +1464,8 @@
                   "type": "wms",
                   "name": "Biomass - Provincial electricity production from biodegradable RU (GWh)",
                   "description": "Map of production from biodegradable urban waste plants at the provincial level, expressed in GWh, over the years.<br>The provincial production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) was calculated starting from the data of percentage production of the national total.<br> Due to rounding in the starting data, in some cases, the sum of the production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) of a given province does not coincide with the total biomass production (including all types) of the province itself (statistical data provided by TERNA).<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=194&lingua=EN&descrizione=Biomass - Provincial electricity production from biodegradable RU (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production from biodegradable RU (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1431,7 +1492,8 @@
                   "type": "wms",
                   "name": "Biomass - Provincial electricity production from bioliquids (GWh)",
                   "description": "Map of production from bioliquid plants at provincial level, expressed in GWh, over the years.<br> The provincial production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) was calculated starting from the percentage production data on the national total.<br> Due to rounding in the starting data, in some cases, the sum of the production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) of a given province does not coincide with the total biomass production (including all types) of the province itself (statistical data provided by TERNA).<br> RSE processing starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=191&lingua=EN&descrizione=Biomass - Provincial electricity production from bioliquids (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production from bioliquids (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1458,7 +1520,8 @@
                   "type": "wms",
                   "name": "Biomass - Provincial electricity production from solid biomass other than waste (GWh)",
                   "description": "Map of production from solid biomass plants other than waste at provincial level, expressed in GWh, over the years.<br> The provincial production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) was calculated starting from the percentage production data on the national total.<br> Due to rounding off of the starting data, in some cases, the the sum of the production from bioliquids, biogas, biodegradable urban waste and solid biomass (other than waste) of a given province does not coincide with the total production from biomass (including all types) of the province itself (statistical data provided by TERNA).<br> RSE elaborations starting from GSE, TERNA and ISTAT data (administrative boundaries).\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=200&lingua=EN&descrizione=Biomass - Provincial electricity production from solid biomass other than waste (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production from biomass (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=EN&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1503,7 +1566,8 @@
                   "type": "wms",
                   "name": "Thermoelectric - Regional fossil power (MW)",
                   "description": "Map of installed fossil thermoelectric power at regional level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries)\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=271&lingua=EN&descrizione=Thermoelectric - Regional fossil power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1523,7 +1587,8 @@
                   "type": "wms",
                   "name": "Thermoelectric - Regional fossil production (GWh)",
                   "description": "Map of installed fossil thermoelectric production at regional level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries)\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=272&lingua=EN&descrizione=Thermoelectric - Regional fossil production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_regioni_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Regional production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link </a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_reg}}&lingua=EN&limite=reg\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1543,7 +1608,8 @@
                   "type": "wms",
                   "name": "Thermoelectric - Provincial fossil power (MW)",
                   "description": "Map of installed fossil thermoelectric power at provincial level, expressed in MW, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries)\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=273&lingua=EN&descrizione=Thermoelectric - Provincial fossil power (MW)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                   "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                   //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_regioni_t",
+                   "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                    "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial fossil power (MW) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link</a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=IT&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1563,7 +1629,8 @@
                   "type": "wms",
                   "name": "Thermoelectric - Provincial fossil production (GWh)",
                   "description": "Map of installed fossil thermoelectric production at provincial level, expressed in GWh, over the years.<br> RSE elaborations starting from GSE and ISTAT data (administrative boundaries)\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=274&lingua=EN&descrizione=Thermoelectric - Provincial fossil production (GWh)\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_province_t",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_province_t/wms",
                   "dateFormat":"yyyy",
                   "featureInfoTemplate": {
                     "template": "<p>Provincial production (GWh) <b>{{valore}}</b></p><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id={{var_id}}&anno={{anno}}\">metadata link</a></p><table width=\"220\" border = \"0\" align='center'><tr><td bgcolor='#519AC2' align='center' disabled><a href=\"http://dbeta.rse-web.it/ai_connessione_db_dati_grafico.php?var_id={{var_id}}&cod_ammin={{cod_prov}}&lingua=IT&limite=prov\"><font color='#FFFFFF'>View historical chart</a></font></td></tr></table>"
@@ -1583,7 +1650,8 @@
                   "type": "wms",
                   "name": "Thermoelectric - Plants",
                   "description": "Map of the distribution of thermoelectric plants in operation by 2020 with associated data on: installed capacity, main fuel and conversion technology.\n\n RSE elaboration of data from the Environmental Declarations of Italian thermoelectric power plants registered with EMAS and from the Global Power Plant Database\n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=207&lingua=EN&descrizione=Thermoelectric - Plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_imp_termoel",
+                  //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3v_imp_termoel",
+                  "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/v_imp_termoel/wms",
                   "layers": "new_atlante_integrato:v_imp_termoel",
                   "metadataUrls":[{
                     "title":"metadata link",
@@ -1614,7 +1682,8 @@
                 "type": "wms",
                 "name": "Existing hydroelectric pumped storage plants",
                 "description": "Municipal-scale map of the capacity (in pumped storage) of existing pumped-storage hydroelectric plants.<br>In addition to pumping power, turbine power data (MW), storage capacity (MWh) are also associated with individual plants \n\n <table width=\"120\" border = \"0\" align='left'><tr><td bgcolor='#519AC2' align='center' disabled width=\"100\" height=\"40\" style=\"border-radius: 25px;\"><a href=\"http://dbeta.rse-web.it/ai_selezione_anno_download.php?var_id=222&lingua=EN&descrizione=Existing hydroelectric pumped storage plants\"><font color='#FFFFFF' size = 2> Data Download</a></font></td></tr></table></br></br></br>",
-                "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3po_esistenti_comunali",
+                //"url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/wms?service=WMS&version=1.3.0&request=GetMap&layers=new_atlante_integrato%3po_esistenti_comunali",
+                "url": "https://gis3.rse-web.it/geoserver/new_atlante_integrato/po_esistenti_comunali/wms",
                 "layers": "new_atlante_integrato:po_esistenti_comunali",
                 "featureInfoTemplate": {
                   "template": "<p>Municipality {{comune}}; <br> <p>Pumping power (MW) {{pot_po_mw}}; <br> <p>Turbine power (MW) {{pot_tur_mw}}; <br> <p>Storage capacity (MWh) {{cap_acc_mwh}}; <br><p style='display: block; text-align: center;'> <a href=\"http://dbeta.rse-web.it/atlante_integrato_metadati.php?var_id=222\">metadata link</a></p>"

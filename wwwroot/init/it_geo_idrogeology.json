@@ -15,12 +15,21 @@
       "members": [
       {
         "type": "wms",
+        "name": "Carta Permeabilità",
+        "description": "Carta Permeabilità",
+        "url": "https://gis3.rse-web.it/geoserver/geologia/wms?service=WMS&version=1.3.0&request=GetMap&layers=geologia%3Acarta_permeabilita",
+
+        "id": "geo_carta_permeab"
+      },
+      {
+        "type": "wms",
         "name": "Carta idrogeologica - tectonic lineaments",
         "description": "Carta idrogeologica - tectonic lineaments",
         "url": "https://sinacloud.isprambiente.it/arcgisadv/services/CII_500K_service/MapServer/WMSServer?request=GetCapabilities&sevice=WMS",
         "layers": "6",
         "id": "geo-tectonic_lineaments"
       },
+      
       {
         "type": "wms",
         "name": "Carta idrogeologica - isopiezometric_lines",

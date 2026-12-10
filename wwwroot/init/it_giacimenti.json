@@ -51,7 +51,7 @@
       },
       {
         "name": "Piattaforme attive",
-        "description": "zzzzzzzzzz Mappa geologica italiana 1:100000 visibili dalla scala 1:2000 Origine sito isprambiente",
+        "description": "Descrizione Piattaforme attive",
         "type": "kml",
         "url": "test/piattaforme.kml",
         "metadataUrls":[{

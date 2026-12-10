@@ -25,20 +25,21 @@
               "name": "Titoli minerari vigenti",
               "type": "kml",
               "url": "test/titoli_idrocarburi.kml",
-              "description":"Ubicazione dei titoli vigenti di stoccaggio dati derivanti dal sito UNIMIG...... link: fffff"
+              "description":"Ubicazione dei titoli vigenti di stoccaggio dati derivanti dal sito UNMIG"
              },
               {
               "id": "geowebgis_conc_stocc_kml",
               "name": "Concessioni di stoccaggio",
               "type": "kml",
               "url": "test/titoli_stoccaggio.kml",
-              "description":"Ubicazione delle concessioni di stoccaggio dati derivanti dal sito UNIMIG...... link: fffff"
-            },{
+              "description":"Ubicazione delle concessioni di stoccaggio dati derivanti dal sito UNMIG"
+            },
+            {
               "id": "geowebgis_istanze_conferimento",
               "name": "Istanze per il conferimento",
               "type": "kml",
-              "url": "",
-              "description":"Istanze per il conferimento dati derivanti dal sito UNIMIG...... link: va scaricato TODO"
+              "url": "test/titoli_stoccaggio.kml",
+              "description":"Istanze per il conferimento dati derivanti dal sito UNMIG"
              } 
           ]
         },
@@ -54,7 +55,7 @@
               "name": "Titoli minerari cessati",
               "type": "kml",
               "url": "test/titoli_cessati.kml",
-              "description":"Ubicazione dei titoli cessati delle concessioni di stoccaggio dati derivanti dal sito UNIMIG...... link: fffff"
+              "description":"fff Ubicazione dei titoli cessati delle concessioni di stoccaggio dati derivanti dal sito UNIMIG...... link: fffff"
             }
         ]
       }
